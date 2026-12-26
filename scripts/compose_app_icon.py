@@ -89,11 +89,11 @@ def compose(mark, base, rounded=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mark", type=Path)
-    parser.add_argument("--base", required=True, help="Preset name in assets/bases or path to SVG")
+    parser.add_argument("--base", required=True, help="Preset name in presets/bases or path to SVG")
     parser.add_argument("--rounded", action="store_true", help="Preview mask only")
     parser.add_argument("-o", "--output", type=Path, required=True)
     args = parser.parse_args()
-    base = Path(args.base) if args.base.endswith(".svg") else HOME / "assets/bases" / (args.base + ".svg")
+    base = Path(args.base) if args.base.endswith(".svg") else HOME / "presets/bases" / (args.base + ".svg")
     try:
         svg = compose(args.mark, base, args.rounded)
         args.output.parent.mkdir(parents=True, exist_ok=True)

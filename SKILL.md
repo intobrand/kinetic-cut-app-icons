@@ -7,11 +7,11 @@ metadata:
 
 # Kinetic Cut App Icons
 
-Read [the design specification](spec.json) and [the collection index](assets/manifest.json).
+Read [the design specification](spec.json) and [the collection](https://intobrand.design/app-icons/kinetic-cut).
 Inspect the three gold-standard logo anchors before drawing:
-- **Orbital Cradle**: [nova-orbit](assets/logos/nova-orbit.svg) and [signal-wave](assets/logos/signal-wave.svg) (two opposing swept kinetic arcs flanking a bold sculpted core emblem).
-- **Diagonal Portal Brackets**: [surge-frame](assets/logos/surge-frame.svg) and [audio-bars](assets/logos/audio-bars.svg) (opposing diagonal corner brackets framing a bold high-contrast hero core).
-- **Fractured Architectural Shell**: [spark-terminal](assets/logos/spark-terminal.svg) and [tag-drop](assets/logos/tag-drop.svg) (a slanted geometric shell parametrically sliced open to energize an internal glyph).
+- **Orbital Cradle**: [nova-orbit](examples/logos/nova-orbit.svg) and [signal-wave](examples/logos/signal-wave.svg) (two opposing swept kinetic arcs flanking a bold sculpted core emblem).
+- **Diagonal Portal Brackets**: [surge-frame](examples/logos/surge-frame.svg) and [audio-bars](examples/logos/audio-bars.svg) (opposing diagonal corner brackets framing a bold high-contrast hero core).
+- **Fractured Architectural Shell**: [spark-terminal](examples/logos/spark-terminal.svg) and [tag-drop](examples/logos/tag-drop.svg) (a slanted geometric shell parametrically sliced open to energize an internal glyph).
 
 ## Starting a new brief
 
@@ -40,8 +40,8 @@ Default every new concept into one of these three proven Kinetic Cut brand-mark 
    - **Law 3 · Portal Penetration Halo**: When a hero element (arrow, bolt, beam, checkmark) enters or pierces a container/tray/bracket, keep the container opening wide with zero inward-hooking tips that collide with the hero, and maintain a strict `>= 18 u` edge-to-edge negative-space halo between the piercing core and every cradle wall or floor.
    - **Law 4 · Tangent Arrowhead & Cog Clearance**: Arrowheads on curved orbital arcs must be constructed mathematically from the arc endpoint's exact forward unit tangent and outward normal (`t_hat`, `n_hat`), using a sculpted solid dart fused cleanly onto the arc tip (or an open chevron clearing the incoming ribbon by `>= 18 u`)—never folding back into the arc body. Likewise, radial teeth on split arcs must be cleanly inset from rounded arc tips (`>= 20°`) to avoid pinched crab-claw corners.
 5. Deliver two pure-vector foreground polarities for every mark:
-   - Dark ink master (`assets/logos/<slug>.svg`, explicit fill `#121216`) for light/high-luminance bases (`white`, `yellow`, `green`).
-   - Light ink reverse (`assets/logos/<slug>-reverse.svg`, explicit fill `#F6F6F3`) for dark/deep-chroma bases (`black`, `red`, `blue`, `prism`).
+   - Dark ink master (`output/logos/<slug>.svg`, explicit fill `#121216`) for light/high-luminance bases (`white`, `yellow`, `green`).
+   - Light ink reverse (`output/logos/<slug>-reverse.svg`, explicit fill `#F6F6F3`) for dark/deep-chroma bases (`black`, `red`, `blue`, `prism`).
    Use only closed `<path>` elements with explicit six-digit hex fills and `fill-rule="evenodd"` for true cutouts. Zero `<stroke>`, `<filter>`, `<image>`, or `<text>`.
 
 ## Create or reuse a layer
@@ -51,7 +51,7 @@ For a new app concept, sketch two distinct logo-grade silhouettes in one ink and
 Always run the bundled geometric craft auditor before composing or shipping:
 
 ```bash
-python3 scripts/kinetic_audit.py assets/logos/<slug>.svg --strict --overlaps
+python3 scripts/kinetic_audit.py output/logos/<slug>.svg --strict --overlaps
 ```
 
 Confirm `0 error(s), 0 warning(s)` and verify that every reported `OVERLAP` pair is an intentional structural fusion (such as an arrow shaft meeting its dart head) rather than an accidental collision (such as a tray wall touching a penetrating arrow).
@@ -59,9 +59,9 @@ Confirm `0 error(s), 0 warning(s)` and verify that every reported `OVERLAP` pair
 For a base color swap, reuse the foreground SVG verbatim—selecting the matching polarity (`-reverse.svg` on `black`, `red`, `blue`, `prism`; master `.svg` on `white`, `yellow`, `green`). The `prism` base uses the same top-lit volumetric dark obsidian surface as `black`, paired with a crisp `12 px` inside rainbow rim (`#A8F5E3` top-right cyan light source → `#FAF2CC` → `#FAB8D6` → `#A3C7FF` → `#94ABFC` bottom-left blue-violet, zero outer/inner glow) and a matching `gradientUnits="userSpaceOnUse"` `foreground-ink` gradient (`x1="208" y1="48" x2="48" y2="208"`). `compose_app_icon.py` automatically applies that single shared canvas-space gradient across every foreground `<path>` so multi-part icons share one unified light field aligned with the rim (in Figma, flatten all foreground vectors into one node before applying the gradient, with zero drop-shadow glow). Run the bundled composer with a fresh output filename (the script refuses to overwrite existing files; remove prior output first when iterating on the same name):
 
 ```bash
-python3 scripts/compose_app_icon.py assets/logos/nova-orbit-reverse.svg --base black -o nova-orbit--black.svg
-python3 scripts/compose_app_icon.py assets/logos/nova-orbit.svg --base white -o nova-orbit--white.svg
-python3 scripts/compose_app_icon.py assets/logos/nova-orbit-reverse.svg --base prism --rounded -o nova-orbit--prism-preview.svg
+python3 scripts/compose_app_icon.py examples/logos/nova-orbit-reverse.svg --base black -o nova-orbit--black.svg
+python3 scripts/compose_app_icon.py examples/logos/nova-orbit.svg --base white -o nova-orbit--white.svg
+python3 scripts/compose_app_icon.py examples/logos/nova-orbit-reverse.svg --base prism --rounded -o nova-orbit--prism-preview.svg
 ```
 
 Use `--rounded` only for separate platform preview renders; deliver full-bleed square SVGs for production handoff so iOS/macOS applies its native squircle mask cleanly. If composing manually in Figma or Illustrator, align foreground and base at `(0, 0)` without scaling and keep `background` and `foreground` groups separate.

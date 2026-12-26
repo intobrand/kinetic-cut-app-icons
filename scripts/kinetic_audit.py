@@ -10,7 +10,7 @@ Enforces the Binary Gap Law (Zero Hairline Slivers) and Kinetic Cut structural i
 
 Usage:
   python3 kinetic_audit.py path/to/icon.svg [...]
-  python3 kinetic_audit.py path/to/assets/logos/ --strict
+  python3 kinetic_audit.py path/to/output/logos/ --strict
 """
 from __future__ import annotations
 

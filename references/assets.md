@@ -1,9 +1,5 @@
-# Kinetic Cut App Icons asset guide
+# Kinetic Cut App Icons
 
-50 modular app icon designs with 7 interchangeable bases. See the [asset manifest](../assets/manifest.json) for file names and the [specification](../spec.json) for design values.
+[Preview the collection](https://intobrand.design/app-icons/kinetic-cut) · [Download all 50 designs](https://intobrand.design/kinetic-cut-app-icons.zip)
 
-- [assets/icons/](../assets/icons/) — 125 files
-- [assets/logos/](../assets/logos/) — 100 files
-- [assets/bases/](../assets/bases/) — 7 files
-
-[Style skill](../SKILL.md) · [License](../LICENSE.txt)
+The download has its own manifest.json inside the assets folder. The installed [Skill](../SKILL.md) uses [its own index](../skill-resources.json).

@@ -1,0 +1,161 @@
+{
+  "name": "kinetic-cut-app-icons",
+  "version": "1.3.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1067,
+      "sha256": "42d90cf02bc7fb8687ce0cf1b32a8801912d2069d77ceae9cc8e9dc24039e7c9"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1005,
+      "sha256": "1b49453ada2695f53e9ada42b9a32c9606209a0c3d3551196549446a6c16a5d6"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 12070,
+      "sha256": "3098e8dc669cd30314947ce0724988983ee46da0db693eba95a8b17c1d729c4a"
+    },
+    {
+      "id": "resource:examples/logos/audio-bars.svg",
+      "path": "examples/logos/audio-bars.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2337,
+      "sha256": "18a6d8801c113bf960334847ba028a7afd7a142001c2ed5149491e4f2465829b"
+    },
+    {
+      "id": "resource:examples/logos/nova-orbit-reverse.svg",
+      "path": "examples/logos/nova-orbit-reverse.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2530,
+      "sha256": "6a67f76367af4905ed0fcaca4b2cc2426267ca3c095312dba486989ba50a81ff"
+    },
+    {
+      "id": "resource:examples/logos/nova-orbit.svg",
+      "path": "examples/logos/nova-orbit.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2530,
+      "sha256": "1c60e92d764be16f0743a61f9be60bda941175a4d9378c5d7d408c68e18d1e29"
+    },
+    {
+      "id": "resource:examples/logos/signal-wave.svg",
+      "path": "examples/logos/signal-wave.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2523,
+      "sha256": "0e1f54134336b80d5cc6d288022075793d18bee703d4524eea26dc10da7a65f8"
+    },
+    {
+      "id": "resource:examples/logos/spark-terminal-reverse.svg",
+      "path": "examples/logos/spark-terminal-reverse.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 3291,
+      "sha256": "42f2c2e5ac774ea20414b6c83793058a385bad8b83083000b1519bc5edac56cf"
+    },
+    {
+      "id": "resource:examples/logos/spark-terminal.svg",
+      "path": "examples/logos/spark-terminal.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 3291,
+      "sha256": "ab8f10734183ca756696aebdb9225a2af0b758bc2e76924d978231d32d1090b4"
+    },
+    {
+      "id": "resource:examples/logos/surge-frame.svg",
+      "path": "examples/logos/surge-frame.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1757,
+      "sha256": "b54fe7e17375e112b0806010b96adcd040a31ab5e54b3e556d3a7829b26ae3fe"
+    },
+    {
+      "id": "resource:examples/logos/tag-drop.svg",
+      "path": "examples/logos/tag-drop.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2225,
+      "sha256": "f874d59cd457c40e9fc3db587cab467f6eae09cdda69751fa45f7c2a19371a7e"
+    },
+    {
+      "id": "resource:presets/bases/black.svg",
+      "path": "presets/bases/black.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2253,
+      "sha256": "849765bb5463be91605dd9eb7b20341095727c1406c992672b071c24ec780292"
+    },
+    {
+      "id": "resource:presets/bases/blue.svg",
+      "path": "presets/bases/blue.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2081,
+      "sha256": "ff6dbbf840b9737cef2d76909fef74acce20695b364ea9bc4efbb1000c40fcc5"
+    },
+    {
+      "id": "resource:presets/bases/green.svg",
+      "path": "presets/bases/green.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2078,
+      "sha256": "390f2d8eb9b7bcd811e8015049fe259cbd70601d18ef073cd745b39af1bb25e9"
+    },
+    {
+      "id": "resource:presets/bases/prism.svg",
+      "path": "presets/bases/prism.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2558,
+      "sha256": "1ba8f28975328c1399e15dd2e00bf9942955f32bd7b23d49ab5c7b81f78359c1"
+    },
+    {
+      "id": "resource:presets/bases/red.svg",
+      "path": "presets/bases/red.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2084,
+      "sha256": "334cefd8a46d290a8c821f35aebfde767bda2f58030c3793ed02cda9f2c3a1b9"
+    },
+    {
+      "id": "resource:presets/bases/white.svg",
+      "path": "presets/bases/white.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2082,
+      "sha256": "62e228b92315e0ffcaa1bafc2c0899cf1b001aa4a45c525f16e126240939dc55"
+    },
+    {
+      "id": "resource:presets/bases/yellow.svg",
+      "path": "presets/bases/yellow.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2081,
+      "sha256": "99d1415bc3d9685e4b735fc49fb1f53396d45643a042c34900aca8aac87e3ffc"
+    },
+    {
+      "id": "resource:references/assets.md",
+      "path": "references/assets.md",
+      "media_type": "text/markdown",
+      "bytes": 327,
+      "sha256": "e7aebb1fc563d02b3a3434181a6a4cedb447091bb42ad9c55fc2d3434d20d584"
+    },
+    {
+      "id": "resource:scripts/compose_app_icon.py",
+      "path": "scripts/compose_app_icon.py",
+      "media_type": "text/x-python",
+      "bytes": 5304,
+      "sha256": "aa0addf22e065bb81fb315de6a216b29ff6c2a6cf58bd5580047157c2037a91b"
+    },
+    {
+      "id": "resource:scripts/kinetic_audit.py",
+      "path": "scripts/kinetic_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 12635,
+      "sha256": "7f3ed851fbc0d48ecc2ba99f6d62d586fd957ca8e00a765747ea1b37b7dc6080"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 2830,
+      "sha256": "43569d722c52abaa1603a6561d38f13fa3e616431074f672581bb3bb908449cd"
+    }
+  ]
+}
